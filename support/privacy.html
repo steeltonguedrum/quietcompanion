@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="了解「坐一会儿」如何在本机保存和删除心情记录、窗景照片、互动足迹与偏好。">
+<title>坐一会儿 · 隐私政策 / Privacy Policy</title>
+<link rel="icon" href="app-icon.png" type="image/png">
+<style>
+    :root {
+      color-scheme: light;
+      font-family: "Instrument Sans", "PingFang SC", -apple-system, BlinkMacSystemFont, "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+      color: #232930;
+      background: #f5f3ed;
+      --paper: #fffdf7;
+      --navy: #141e35;
+      --muted: #535963;
+      --line: #deddd5;
+    }
+
+    * { box-sizing: border-box; }
+    body, h1, h2, p { margin: 0; }
+    [hidden] { display: none !important; }
+    a { color: inherit; text-underline-offset: 4px; }
+    a:focus-visible { outline: 3px solid #ad671e; outline-offset: 4px; }
+
+    .shell {
+      width: min(792px, calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-block: 17px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      line-height: 1.3;
+      text-decoration: none;
+    }
+
+    .brand img { flex: none; border-radius: 9px; }
+
+    .languages {
+      display: flex;
+      flex: none;
+      padding: 3px;
+      border: 1px solid var(--line);
+      border-radius: 100px;
+      background: var(--paper);
+    }
+
+    .languages a {
+      display: grid;
+      align-items: center;
+      min-height: 44px;
+      padding-inline: 12px;
+      border-radius: 100px;
+      text-decoration: none;
+      font-size: .88rem;
+    }
+
+    .languages a[aria-current="true"] { background: var(--navy); color: white; }
+
+    .policy { margin-bottom: 42px; }
+
+    .intro {
+      padding: clamp(24px, 5vw, 48px);
+      border-radius: 24px 24px 0 0;
+      background: radial-gradient(ellipse at 100% 0%, #2c3859, var(--navy) 75%);
+      color: #fff8e9;
+    }
+
+    .intro h1 {
+      font-family: "Instrument Serif", "Songti SC", Georgia, serif;
+      font-size: clamp(2.15rem, 6vw, 3.7rem);
+      line-height: 1.15;
+      letter-spacing: -.035em;
+    }
+
+    .intro p { margin-top: 12px; }
+    .intro .date { color: #e3d4b6; font-size: .92rem; }
+
+    .content {
+      padding: 0 clamp(20px, 5vw, 48px);
+      border: 1px solid var(--line);
+      border-top: 0;
+      border-radius: 0 0 24px 24px;
+      background: var(--paper);
+    }
+
+    .content section, .content footer { padding-block: 22px; }
+    .content section + section, .content footer { border-top: 1px solid var(--line); }
+    h2 { font-size: 1.22rem; line-height: 1.35; }
+    .content p { margin-top: 9px; color: var(--muted); }
+    .content a { color: #263d63; overflow-wrap: anywhere; }
+
+    @media (max-width: 480px) {
+      .shell { width: calc(100% - 28px); }
+      .brand { gap: 7px; font-size: .88rem; }
+      .brand img { width: 32px; height: 32px; }
+      .languages a { padding-inline: 9px; }
+    }
+  
+    :root { --navy: #302638; --muted: #5e5354; --paper: #fffdf9; --line:#e4dcd4; color:#302832; background:#f8f4ee; }
+    [hidden]{ display:none!important }
+    .topbar { min-height:76px; }
+    .brand {min-width:0}
+    .languages a {min-height:40px;display:flex;align-items:center}
+    .hero, .intro { background:radial-gradient(ellipse 56% 150% at 78% 82%,#664252 0%,#392e42 55%,#252132 100%); }
+    .hero-art{mask-image:none;-webkit-mask-image:none;width:min(100%,390px)}
+    .hero h1 {font-size:clamp(2rem,4.6vw,3.6rem);letter-spacing:-.025em;line-height:1.22}
+    .hero p {max-width:40ch;color:#eee0db;line-height:1.8}
+    .actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px 22px;margin-top:24px}
+    .actions .email, .actions .gallery-link{margin:0}
+    .email{font-size:.98rem}
+    .hero .email {background:#ffcd98;color:#392534}
+    .contact {background:#f0e7db;border-color:#e6d8cb}
+    .small-link {display:block;margin-top:17px;color:#74492d;text-underline-offset:4px;font-size:.94rem;}
+    .contact .email:hover {background:#5f4153}
+    .content a {color:#754528;text-underline-offset:3px}
+    .intro p{max-width:65ch}
+    .intro .date {color:#ffd4ac;letter-spacing:.02em}
+    .site-footer {display:flex;gap:24px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+    .screenshot img{width:min(100%,225px)}
+    .screenshot{padding:20px;gap:14px}
+    .screenshot:hover{background:#fff9ef}
+    @media(max-width:850px){
+      .help-layout{grid-template-columns:1fr}
+      .contact .small-link{display:inline-block;margin-left:16px}
+    }
+    @media(max-width:660px){
+      .hero {display:flex;flex-direction:column;gap:0;align-items:center}
+      .hero-copy{width:100%;padding:26px 22px 0}
+      .hero-art{position:static;width:204px;opacity:1;margin:-4px auto -5px}
+      .actions{margin-top:18px;gap:16px}
+      .hero p{margin-top:10px;font-size:.97rem}
+      .hero h1{font-size:clamp(1.8rem,7vw,2.4rem)}
+      .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .screenshot{padding:10px;gap:9px}
+      .contact .small-link{display:block;margin-left:0}
+      .languages a{padding-inline:9px}
+      .email{font-size:.9rem;padding-inline:12px}
+      .actions .gallery-link{font-size:.9rem}
+      .site-footer{gap:5px}
+    }
+    @media(max-width:360px){.shell{width:calc(100% - 22px)}.languages a{font-size:.8rem;padding-inline:7px}.contact{padding:16px}.hero-copy{padding:22px 16px 0}}
+    @media print{.languages,.hero-art,.gallery{display:none}.intro,.intro .date,.hero,.hero p{background:white;color:#222}}
+.date span{display:inline-block;margin-inline-start:12px}@media(max-width:640px){.date span{display:block;margin-inline-start:0}}
+</style>
+</head>
+<body class="policy-page">
+<header class="shell topbar">
+<a class="brand" href="index.html#zh"><img src="app-icon.png" alt="" width="38" height="38"><span>坐一会儿</span></a>
+<nav class="languages" aria-label="语言 / Language"><a href="#zh" lang="zh-Hans" aria-current="true">简体中文</a><a href="#en" lang="en">English</a></nav>
+</header>
+<main class="shell">
+<article id="zh" class="locale policy" lang="zh-Hans" aria-labelledby="zh-title">
+<header class="intro"><h1 id="zh-title">隐私政策</h1>
+<p class="date">坐一会儿 · 版本 1.0.0 <span>更新于 2026 年 12 月 18 日</span></p>
+<p>「坐一会儿」无需注册。你的心情记录和照片保存在设备上，App 不会将它们上传给我们。我们没有在 App 中加入广告、第三方分析或跨 App 跟踪工具，也不会出售你的个人信息。</p></header>
+<div class="content">
+<section><h2>心情、便笺和练习记录</h2><p>当你保存心情便笺、折好的纸条、练习感受或小目标时，App 会在本机保存你选择的内容和相关日期，用于「我的记录」和「每日回顾」。完成的练习也会计入回顾。折纸便笺默认不保存，未保存的文字在离开页面后消失。我们无法从服务器读取或恢复这些记录。</p></section>
+<section><h2>今日足迹和小猫回忆</h2><p>「今日足迹」默认在本机记录部分操作的类型、时间和次数，例如打开故事、选择一项情绪引导或调整声音。足迹可能反映你选择的感受，但不包含你输入的便笺正文。App 刷新日期时会清理前一天的足迹。你可以在「更多 → 每日回顾 → 今日足迹」暂停、删除单条或清空。小猫回忆另行保存首次互动、互动天数和最近日期，可在「更多 → 小猫回忆」暂停或清空。</p></section>
+<section><h2>房间设置与照片</h2><p>为在下次打开时恢复房间，App 在本机记录窗景、灯光、音量、朗读音色、小猫名字等偏好，也会保存收藏和最近阅读的位置。只有当你主动选择窗景照片时，App 才会通过系统照片选择器读取所选图片，并在本机保存缩小后的副本。前往「更多 → 布置房间 → 移除窗景照片」可以删除副本，相册原图不受影响。</p></section>
+<section><h2>离线音频与系统显示</h2><p>朗读音频在发布前制作并内置。使用时不会把你的文字或录音发送给语音服务，也无需麦克风权限。iOS 可在锁屏、控制中心或灵动岛显示正在播放的标题、封面、练习名称或计时进度。旁人可能看到这些信息。你可以停止播放、结束练习，或在系统设置中管理实时活动。主屏幕小组件提供打开房间和练习的快捷入口。</p></section>
+<section><h2>保存、备份与删除</h2><p>除今日足迹等有单独期限的数据外，本地内容会保留到被替换、清除或删除 App。你可以在「更多 → 我的记录」左滑删除记录，在「每日回顾」删除手动添加的小目标。App 将便笺、目标与练习记录、今日足迹和窗景照片的存储目录标记为不参与系统备份。其他偏好可能随设备设置备份。App 不提供账号同步。要移除设备上的全部 App 数据，请在 iOS 中选择「删除 App」。「卸载 App」会保留文稿和数据。</p></section>
+<section><h2>技术支持和网站访问</h2><p>如果你主动发邮件，我们会收到你的邮箱地址、邮件正文及你附上的文件，用于回复和排查问题。邮件会经由邮件服务商处理。请遮挡截图中的个人信息，避免发送私人便笺。你可以联系我们申请查阅或删除相关邮件。本网站未加入广告或访问统计脚本。访问页面时，托管服务商可能为提供和保护网站而处理 IP 地址、访问时间和浏览器信息。</p></section>
+<section><h2>隐私问题与政策更新</h2><p>如果你想了解数据处理方式、提出更正或删除请求，请发邮件至 <a href="mailto:aitripnow@gmail.com">aitripnow@gmail.com</a>。我们会在本页发布新的政策并更新日期。</p></section>
+<footer><a href="index.html#zh">← 返回技术支持</a></footer></div>
+</article>
+<article id="en" class="locale policy" lang="en" aria-labelledby="en-title">
+<header class="intro"><h1 id="en-title">Privacy Policy</h1>
+<p class="date">Sit a While (坐一会儿) · Version 1.0.0 <span>Updated December 18, 2026</span></p>
+<p>Sit a While requires no account. Your journal and photos stay on your device. The app does not upload them to us. It includes no ads, third-party analytics or cross-app tracking. We do not sell your personal information.</p></header>
+<div class="content">
+<section><h2>Notes, moods and exercises</h2><p>When you save a mood entry, folded note, reflection or goal, the app stores the content you choose and related dates on your device for My records and Daily review. Completed exercises appear in the review. Folded notes are temporary by default. Unsaved text disappears when you leave the page. We have no server copy from which to read or restore these records.</p></section>
+<section><h2>Daily activity and cat memories</h2><p>By default, the activity log records the type, time and count of certain actions locally, such as opening a story, choosing an emotional support guide or changing sounds. It may reflect the feelings you selected but excludes your typed note text. When the app refreshes for a new day it removes earlier activity. In More → Daily review → Today’s activity, pause logging, delete one item or clear the log. Cat memories separately store first interactions, days of interaction and recent dates. Pause or clear them in More → Cat memories.</p></section>
+<section><h2>Room settings and photos</h2><p>To restore your room, the app keeps preferences such as the window view, lighting, volume, narrator and cat name locally, along with favorites and recent reading selections. If you choose a window photo, the app receives the selected image through the system photo picker and saves a resized copy locally. Remove the copy in More → Room settings → Remove window photo. The original stays in Photos.</p></section>
+<section><h2>Offline audio and system displays</h2><p>Narration is produced before release and bundled with the app. Playback requires no microphone access and sends no text or recordings to a voice service. iOS may display titles, artwork, exercise names or timer progress on the Lock Screen, in Control Center or on the Dynamic Island. Others may see this information. You can stop playback, end a session or manage Live Activities in system settings. Home Screen widgets provide shortcuts to the room and exercises.</p></section>
+<section><h2>Retention, backups and deletion</h2><p>Unless a shorter period is described above, local content remains until replaced, cleared or deleted with the app. Swipe left in More → My records to delete an entry. Remove manual goals in Daily review. The app marks the folders for notes, goals and exercises, daily activity and window photos for exclusion from system backups. Other preferences may be backed up depending on device settings. There is no account sync. Choose Delete App in iOS to remove app data from the device. Offload App keeps documents and data.</p></section>
+<section><h2>Support and website visits</h2><p>If you email us, we receive your address, message and attachments to answer your request and troubleshoot the issue. Email providers process the correspondence. Please redact personal details and avoid sending private notes. You can ask us to review or delete correspondence. This site has no advertising or analytics scripts. The hosting provider may process IP addresses, request times and browser information to deliver and secure the site.</p></section>
+<section><h2>Privacy questions and updates</h2><p>For questions about data handling or to request a correction or deletion, contact <a href="mailto:aitripnow@gmail.com">aitripnow@gmail.com</a>. We will post revisions on this page and update the date.</p></section>
+<footer><a href="index.html#en">← Back to support</a></footer></div>
+</article>
+</main>
+<script>
+const policy = document.body.classList.contains('policy-page');
+function localize() {
+ const key = location.hash.slice(1);
+ const en = key === 'en' || key.startsWith('en-');
+ const lang = en ? 'en' : 'zh';
+ document.documentElement.lang = en ? 'en' : 'zh-Hans';
+ document.title = (en ? 'Sit a While · ' : '坐一会儿 · ') + (policy ? (en?'Privacy Policy':'隐私政策') : (en?'Support':'技术支持'));
+ const brand = document.querySelector('.brand');
+ brand.href = (policy ? 'index.html' : '') + '#' + lang;
+ brand.querySelector('span').textContent = en ? 'Sit a While' : '坐一会儿';
+ for(const a of document.querySelectorAll('.languages a')){
+   const selected = a.hash === '#' + lang;
+   document.getElementById(a.hash.slice(1)).hidden = !selected;
+   if(selected) a.setAttribute('aria-current','true');
+   else a.removeAttribute('aria-current');
+ }
+ const dest = document.getElementById(key);
+ if(dest && dest.tagName==='DETAILS') dest.open=true;
+ if(dest && dest.id!==lang) dest.scrollIntoView();
+ else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',localize);
+document.addEventListener('click',event=>{
+ const a=event.target.closest('a[href^="#"]');
+ if(a && a.hash===location.hash){event.preventDefault();localize();}
+});
+localize();
+</script>
+</body>
+</html>
